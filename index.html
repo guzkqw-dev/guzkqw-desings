@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>guzkqw dev</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    /* Header / tela inicial */
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #111;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #e60000;
+      margin-bottom: 20px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.5rem;
+      color: #fff;
+      margin-bottom: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .btn-start {
+      padding: 15px 35px;
+      font-size: 1.2rem;
+      color: #fff;
+      border: 2px solid #e60000;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-start:hover {
+      background: #e60000;
+      color: #fff;
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #e60000;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Conteúdo principal */
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: #111;
+      border-left: 5px solid #e60000;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(230,0,0,0.4);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card h2 {
+      color: #e60000;
+      margin-bottom: 10px;
+    }
+
+    .card a {
+      color: #e60000;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .card a:hover {
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      border-top: 2px solid #e60000;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      header p {
+        font-size: 1.2rem;
+      }
+      .btn-start {
+        font-size: 1rem;
+        padding: 12px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bem-vindo</h1>
+    <p>Entre e confira meus contatos e redes</p>
+    <a href="#contatos" class="btn-start">Começar</a>
+  </header>
+
+  <section id="contatos">
+    <div class="card">
+      <h2>Instagram</h2>
+      <p><a href="https://instagram.com/085_guihh" target="_blank">@085_guihh</a></p>
+      <p><a href="https://instagram.com/guzkqw" target="_blank">@guzkqw</a></p>
+    </div>
+
+    <div class="card">
+      <h2>TikTok</h2>
+      <p><a href="https://tiktok.com/@guzkqw" target="_blank">@guzkqw</a></p>
+    </div>
+
+    <div class="card">
+      <h2>WhatsApp</h2>
+      <p><a href="https://wa.me/5585992465325" target="_blank">+55 85 9 9246-5325</a></p>
+    </div>
+  </section>
+
+  <footer>
+    guzkqw dev
+  </footer>
+
+</body>
+</html>
